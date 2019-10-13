@@ -112,9 +112,7 @@ You see, with the return of callback, Hooks are at least as good at handling sta
 
 Ok, that's it for Hooks on handling state.
 
-==================  
-☕ Suggest taking a break and looking into the distance for a few minutes
-==================  
+==== ☕ Suggest taking a break and looking into the distance for a few minutes ====
 
 ## Next, talk about the life cycle.
 
@@ -210,9 +208,7 @@ useLifeCycle({
 
 Then the recommended practice is to write the paired logic in didMountAndWillUnmount, and others in didMount and willUnmount.
 
-==================    
-☕ I suggest you take a break and listen a piece of music   
-================== 
+==== ☕ I suggest you take a break and listen a piece of music===== 
 
 ## Finally, let's talk about Instance Variables
 
@@ -270,7 +266,7 @@ function comp() {
 
 It is recommended to use `Var` as a suffix to distinguish state when declaring variable names, such as [ xxxVar, setXXXVar ]
 
-====== Ending dividing line ======
+==== Ending dividing line ====
 
 All of the above are using [nice-hooks](https://github.com/daniel-dx/nice-hooks), a third-party open source library to make React Hooks work better.
 
