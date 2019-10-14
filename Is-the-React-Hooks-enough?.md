@@ -112,7 +112,7 @@ You see, with the return of callback, Hooks are at least as good at handling sta
 
 Ok, that's it for Hooks on handling state.
 
-==== ☕ Suggest taking a break and looking into the distance for a few minutes ====
+==== ☕ Suggest taking a break and looking into the distance for a few minutes ==== 
 
 ## Next, talk about the life cycle.
 
@@ -161,7 +161,7 @@ useEffect(() => {
 
 No dependency values are provided, so they are executed after each rendering, similar to componentDidUpdate.
 
-But here is a little problem, that is, when it is initialized and destroyed, it will be executed here too, that is, it will include DidMount and WillUnmout. It needs to write some additional code to support it, but I'm not plan to expand it here.
+But here is a little problem, that is, when it is initialized, it will be executed here too, that is, it will include DidMount. It needs to write some additional code to support it, but I'm not plan to expand it here.
 
 We can also use `useEffect` for the purpose of watching a state or props change. So you will find that the life cycle is mixed in a bunch of `useEffect` code, not so straightforward.
 
@@ -208,7 +208,7 @@ useLifeCycle({
 
 Then the recommended practice is to write the paired logic in didMountAndWillUnmount, and others in didMount and willUnmount.
 
-==== ☕ I suggest you take a break and listen a piece of music===== 
+==== ☕ I suggest you take a break and listen a piece of music ====
 
 ## Finally, let's talk about Instance Variables
 
