@@ -228,11 +228,11 @@ Unfortunately, it is counterproductive, because each time the component is re-re
 
 > Daniel: Oh, it seems to be, now there is only one render function left, and it will be re-executed every time. What should we do?
 
-We can use the official hook `useRefs`, whose `current` attribute will always hold the last value, as follows:
+We can use the official hook `useRef`, whose `current` attribute will always hold the last value, as follows:
 
 ```
 function comp() {
-  const nameRef = useRefs('daniel');
+  const nameRef = useRef('daniel');
 
   function someFn() {
     // get
