@@ -224,11 +224,11 @@ function comp() {
 
 > : 好像是哦，现在就只剩下一个 render 函数，每次都会重新执行，那昨办呢？
 
-我们可以利用 `useRefs` 这个官方 hook，它的 `current` 属性会一直保持最后的值，如下：
+我们可以利用 `useRef` 这个官方 hook，它的 `current` 属性会一直保持最后的值，如下：
 
 ```
 function comp() {
-  const nameRef = useRefs('daniel');
+  const nameRef = useRef('daniel');
 
   function someFn() {
     // get
@@ -243,7 +243,7 @@ function comp() {
 
 > : 按照上面的套路，你肯定会说代码可读性不太好之类的
 
-哎呀，台词都被你抢了。但我仍然还是要说，虽然这样利用 `useRefs` 是达到了目的，但代码看起来总是不那么友好。
+哎呀，台词都被你抢了。但我仍然还是要说，虽然这样利用 `useRef` 是达到了目的，但代码看起来总是不那么友好。
 
 这里依然建议使用 [nice-hooks](https://github.com/daniel-dx/nice-hooks)，它的 `useInstanceVar` hook，用法与 useState 一样，差别就是 setXXX 的时候只是改变实例变量的值而已，并不会导致重新渲染，示例如下：
 
