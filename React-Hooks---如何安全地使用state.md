@@ -176,7 +176,7 @@ export const DemoComp1 = () => {
 
 时间真快，又到了该说再见的时候。
 
-如果你觉得这篇文章写得还可以，还请给下赞哦。
+如果你觉得这篇文章写得还可以，还请点个赞哦。
 
 如果你觉得 [nice-hooks](https://github.com/daniel-dx/nice-hooks) 还不错，还请加颗☆
 哦。
